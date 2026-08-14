@@ -7,7 +7,7 @@ class length
    Scanner rai=new Scanner(System.in);
    System.out.println("enter length");
    int length=rai.nextInt();
-   System.out.println("enter length is:"+length);
+   System.out.println("length  value is:"+length);
    System.out.println("enter width");
    int width=rai.nextInt();
    System.out.println("enter width is:"+width);
